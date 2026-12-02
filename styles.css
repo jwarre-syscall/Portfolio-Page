@@ -111,3 +111,57 @@ body.theme-light #themeToggle{background:var(--accent);color:#fff;border-color:r
   .job{width:100%}
 }
 
+
+.section-box > p {
+  background: var(--card-dark);
+  line-height: 1.55;
+}
+
+body.theme-light .section-box > p {
+  background: var(--card-light);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.project-grid .job {
+  width: 100%;
+  margin: 0;
+  padding: 20px;
+  text-align: left;
+}
+
+.project-grid .job p {
+  line-height: 1.5;
+  text-align: left;
+}
+
+.project-grid .job p:last-child {
+  margin-bottom: 0;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.project-links a {
+  color: #d2adff;
+  text-underline-offset: 3px;
+}
+
+body.theme-light .project-links a {
+  color: #843b00;
+}
+
+@media (max-width: 600px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
