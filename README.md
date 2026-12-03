@@ -17,9 +17,5 @@ Files of note:
 - `assets/` — icons and other static assets
 - `resume.pdf` — canonical resume file used as source content
 
-Theme notes:
-- Default: dark theme inspired by the Personal-Website design (centered headings, purple accent).
-- Light mode: cream background with orange accent; toggle persists via `localStorage`.
-
 Deployment note:
 - A GitHub Actions workflow is included and configured to deploy the site to `gh-pages`.
